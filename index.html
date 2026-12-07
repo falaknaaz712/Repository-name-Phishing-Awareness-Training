@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Awareness Training</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f6fb;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #101d35;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        header h1 {
+            color: #55d6be;
+        }
+
+        nav {
+            background: #1d3557;
+            padding: 14px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: 25px auto;
+            padding: 15px;
+        }
+
+        .card {
+            background: white;
+            padding: 22px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #0001;
+        }
+
+        h2 {
+            color: #173b67;
+            margin-bottom: 12px;
+        }
+
+        .warning {
+            background: #fff1e8;
+            border-left: 5px solid #ed793d;
+            padding: 15px;
+            margin-top: 12px;
+        }
+
+        button {
+            background: #176b87;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 12px;
+        }
+
+        button:hover {
+            background: #104b62;
+        }
+
+        .question {
+            margin: 15px 0;
+        }
+
+        label {
+            display: block;
+            margin: 8px 0;
+            cursor: pointer;
+        }
+
+        #result {
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        footer {
+            background: #101d35;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Phishing Awareness Training</h1>
+        <p>Learn to Identify and Avoid Online Scams</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#recognize">Warning Signs</a>
+        <a href="#safety">Safety Tips</a>
+        <a href="#quiz">Quiz</a>
+    </nav>
+
+    <div class="container">
+
+        <section class="card" id="about">
+            <h2>1. What is Phishing?</h2>
+            <p>
+                Phishing is a type of cyber attack in which attackers
+                pretend to be trusted organizations or people to trick
+                users into sharing sensitive information.
+            </p>
+            <div class="warning">
+                <strong>Remember:</strong> Never share passwords,
+                OTPs or banking details through suspicious links.
+            </div>
+        </section>
+
+        <section class="card" id="recognize">
+            <h2>2. How to Recognize Phishing</h2>
+            <ul>
+                <li>Unknown or suspicious sender addresses.</li>
+                <li>Urgent messages asking for immediate action.</li>
+                <li>Unexpected attachments or links.</li>
+                <li>Spelling and grammar mistakes.</li>
+                <li>Requests for passwords or OTPs.</li>
+                <li>Website addresses that imitate trusted brands.</li>
+            </ul>
+            <div class="warning">
+                Example: An unexpected message claiming your account
+                will be blocked unless you verify your details is suspicious.
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>3. Social Engineering</h2>
+            <p>
+                Social engineering is a technique used to manipulate
+                people into revealing confidential information or
+                performing unsafe actions.
+            </p>
+            <ul>
+                <li>Fake identity or impersonation.</li>
+                <li>False urgency or fear.</li>
+                <li>Fake prize or reward messages.</li>
+                <li>Requests from unknown callers.</li>
+            </ul>
+        </section>
+
+        <section class="card" id="safety">
+            <h2>4. Best Practices for Safety</h2>
+            <ul>
+                <li>Check the sender's email address carefully.</li>
+                <li>Do not open suspicious links or attachments.</li>
+                <li>Use strong and unique passwords.</li>
+                <li>Enable two-factor authentication.</li>
+                <li>Keep your software updated.</li>
+                <li>Report suspicious emails to the organization.</li>
+            </ul>
+        </section>
+
+        <section class="card" id="quiz">
+            <h2>5. Phishing Awareness Quiz</h2>
+            <p>Select the correct answer for each question.</p>
+
+            <div class="question">
+                <p><strong>Q1. What is phishing?</strong></p>
+                <label><input type="radio" name="q1" value="a"> A cyber attack to steal information</label>
+                <label><input type="radio" name="q1" value="b"> A computer game</label>
+                <label><input type="radio" name="q1" value="c"> A programming language</label>
+            </div>
+
+            <div class="question">
+                <p><strong>Q2. What should you do with a suspicious link?</strong></p>
+                <label><input type="radio" name="q2" value="a"> Open it immediately</label>
+                <label><input type="radio" name="q2" value="b"> Verify it before taking action</label>
+                <label><input type="radio" name="q2" value="c"> Share it with everyone</label>
+            </div>
+
+            <div class="question">
+                <p><strong>Q3. Should you share your OTP?</strong></p>
+                <label><input type="radio" name="q3" value="a"> Yes, with strangers</label>
+                <label><input type="radio" name="q3" value="b"> Yes, through any link</label>
+                <label><input type="radio" name="q3" value="c"> No, never share it</label>
+            </div>
+
+            <div class="question">
+                <p><strong>Q4. What is social engineering?</strong></p>
+                <label><input type="radio" name="q4" value="a"> Manipulating people to reveal information</label>
+                <label><input type="radio" name="q4" value="b"> Building a computer</label>
+                <label><input type="radio" name="q4" value="c"> Writing HTML code</label>
+            </div>
+
+            <button onclick="checkQuiz()">Submit Quiz</button>
+            <p id="result"></p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Cyber Security Awareness Project</p>
+        <p>CodeAlpha Internship | Phishing Awareness Training</p>
+    </footer>
+
+    <script>
+        function checkQuiz() {
+            const answers = {
+                q1: "a",
+                q2: "b",
+                q3: "c",
+                q4: "a"
+            };
+
+            let score = 0;
+            let total = Object.keys(answers).length;
+
+            for (let question in answers) {
+                let selected = document.querySelector(
+                    'input[name="' + question + '"]:checked'
+                );
+
+                if (selected && selected.value === answers[question]) {
+                    score++;
+                }
+            }
+
+            document.getElementById("result").textContent =
+                "Your Score: " + score + " / " + total;
+        }
+    </script>
+
+</body>
+
+</html>
